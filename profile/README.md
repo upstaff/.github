@@ -25,7 +25,67 @@ In **2019**, the company rebranded to **Upstaff** and launched its talent market
 - Built a network of over 2,000 vetted experts.
 
 ---
+Here's the updated GitHub README.md content with the new section added. I’ve formatted it cleanly in Markdown and prefixed every link with https://upstaff.com.
+Markdown# Upstaff
 
+**Upstaff** is a London, UK-based technology talent platform and software development services company that connects businesses with vetted software engineers specializing in high-demand fields such as **artificial intelligence**, **machine learning**, **Web3** and **blockchain**, **data engineering**, and general software development.
+
+- **Launched**: ~2019 (roots dating back to 2015)
+- **Leadership**: Co-CEO [Yaroslav Kuntsevych](https://x.com/YKuntsevych)
+- **Engineering roots**: Strong presence in Ukraine (Kyiv, Lviv, Kharkiv)
+- **Talent network**: 2,000+ vetted experts across Europe, Americas, and Asia
+
+**Official website**: [https://upstaff.com/](https://upstaff.com/)
+
+---
+
+## History
+
+### Founding and Early Years
+Upstaff originated around **2015** as a consulting and team augmentation business, primarily focused on providing software development services and staff augmentation from Ukraine.
+
+### Launch as a Platform
+In **2019**, the company rebranded to **Upstaff** and launched its talent marketplace platform, combining talent matching with software development services.
+
+### Expansion and Milestones
+- Established offices in Kyiv, Lviv, Kharkiv (Ukraine), Paris (France), Valencia (Spain), and Mannheim (Germany).
+- Expanded specializations in AI/ML, Web3/Blockchain, and Data Engineering.
+- Built a network of over 2,000 vetted experts.
+
+
+## Hire by Specialization
+
+Upstaff offers specialized talent across multiple high-demand technology domains:
+
+- **[AI Automation, RPA & Agentic Systems](https://upstaff.com/hire/hire-ai-ml-team/)**  
+  LLM copilots, agents, and RPA workflows
+
+- **[AI Engineering](https://upstaff.com/hire/ai/)**  
+  Machine Learning and AI models
+
+- **[Data Analytics and BI](https://upstaff.com/hire/business-intelligence-bi/)**  
+  Power BI, Tableau, and BI dashboards
+
+- **[Data Science and Data Engineering](https://upstaff.com/hire/data-engineering/)**  
+  Data pipelines, Spark, and ML frameworks
+
+- **[Mobile Applications](https://upstaff.com/hire/mobile/)**  
+  iOS, Android, and cross-platform
+
+- **[Digital Platforms and Enterprise Systems](https://upstaff.com/hire/digital-platforms-enterprise-systems/)**  
+  e-Commerce, CRM, ERP, BPA
+
+- **[Clouds](https://upstaff.com/hire/operations-cloud/)**  
+  AWS, Azure, and Google Cloud
+
+- **[Blockchain](https://upstaff.com/hire/blockchain/)**  
+  Smart contracts, dApps, and Web3 solutions
+
+- **[Custom Candidate Selections in 2026](https://upstaff.com/hire/selections/)**  
+  Tailored talent selection services
+
+- **[All Expertise & Categories →](https://upstaff.com/hire/)**
+  
 ## Business Model
 
 ### 1. Talent Marketplace
