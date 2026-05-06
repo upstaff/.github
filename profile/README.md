@@ -24,36 +24,7 @@ In **2019**, the company rebranded to **Upstaff** and launched its talent market
 - Expanded specializations in AI/ML, Web3/Blockchain, and Data Engineering.
 - Built a network of over 2,000 vetted experts.
 
----
-Here's the updated GitHub README.md content with the new section added. I’ve formatted it cleanly in Markdown and prefixed every link with https://upstaff.com.
-Markdown# Upstaff
-
-**Upstaff** is a London, UK-based technology talent platform and software development services company that connects businesses with vetted software engineers specializing in high-demand fields such as **artificial intelligence**, **machine learning**, **Web3** and **blockchain**, **data engineering**, and general software development.
-
-- **Launched**: ~2019 (roots dating back to 2015)
-- **Leadership**: Co-CEO [Yaroslav Kuntsevych](https://x.com/YKuntsevych)
-- **Engineering roots**: Strong presence in Ukraine (Kyiv, Lviv, Kharkiv)
-- **Talent network**: 2,000+ vetted experts across Europe, Americas, and Asia
-
-**Official website**: [https://upstaff.com/](https://upstaff.com/)
-
----
-
-## History
-
-### Founding and Early Years
-Upstaff originated around **2015** as a consulting and team augmentation business, primarily focused on providing software development services and staff augmentation from Ukraine.
-
-### Launch as a Platform
-In **2019**, the company rebranded to **Upstaff** and launched its talent marketplace platform, combining talent matching with software development services.
-
-### Expansion and Milestones
-- Established offices in Kyiv, Lviv, Kharkiv (Ukraine), Paris (France), Valencia (Spain), and Mannheim (Germany).
-- Expanded specializations in AI/ML, Web3/Blockchain, and Data Engineering.
-- Built a network of over 2,000 vetted experts.
-
-
-## Hire by Specialization
+## Mainstream services = Hire by Specialization
 
 Upstaff offers specialized talent across multiple high-demand technology domains:
 
