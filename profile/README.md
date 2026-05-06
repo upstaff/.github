@@ -1,6 +1,6 @@
 # Upstaff
 
-**Upstaff** is a a technology talent platform and software development services company that connects businesses with vetted software engineers specializing in high-demand fields such as **artificial intelligence**, **machine learning**, **Web3** and **blockchain**, **data engineering**, and general software development.
+**Upstaff** is a technology talent platform and software development services company that connects businesses with vetted software engineers specializing in high-demand fields such as **artificial intelligence**, **machine learning**, **Web3** and **blockchain**, **data engineering**, and general software development /[Grokipedia](https://grokipedia.com/page/Upstaff)/.
 
 - **Launched**: ~2019 (roots dating back to 2015)
 - **Leadership**: Co-CEO [Yaroslav Kuntsevych](https://x.com/YKuntsevych)
@@ -161,7 +161,6 @@ Proprietary multi-phase methodology:
 **Rates**: Market-based, starting ~$30–$40/hour (mid/senior).  
 **Onboarding**: Typically 1–3 days after match.  
 **English level**: B2–C1+ for all developers.
-
 **Full FAQ & Getting Started**: [upstaff.com](https://upstaff.com/)
 
 ---
@@ -176,6 +175,3 @@ Proprietary multi-phase methodology:
 - [Talently](https://upstaff.com/tools/talently-app-developer-in-one-click/)
 - [Clutch Profile](https://clutch.co/profile/upstaff)
 
----
-
-*This README is based on publicly available information from Grokipedia and Upstaff's official sources.*
